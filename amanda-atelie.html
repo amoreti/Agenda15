@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amanda Ateliê</title>
+
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        /* Definimos que a sidebar terá uma largura de 120px e cor a cord de fundo goiaba */
+        .w3-sidebar {
+        width: 120px;
+        background: #FF8F8F;
+        }
+
+        /* Define Fonte para todas as tags listadas abaixo */
+        body,
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+        font-family: "Montserrat", sans-serif
+        }
+
+        #main {
+        margin-left: 120px;
+        }
+
+        @media only screen and (max-width: 600px) {#main {margin-left: 0}}
+
+        .w3-text-goiaba {
+        color: #ff8f8f;
+        }
+
+    </style>
+
+
+</head>
+<body class="w3-bar-block" style="background-color: #F7E7CE;">
+
+    <nav class="w3-sidebar w3-bar-block w3-center w3-hide-small">
+        
+        <!-- HOME-->
+         <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-hover-white w3-hover-text-black w3-text-white">
+            <i class="fa fa-home w3-xxlarge"></i>
+            <p>Home</p>
+        </a>
+
+        <!-- Sobre -->
+        <a href="#sobre" class="w3-bar-item w3-button w3-padding-large w3-hover-white w3-hover-text-black w3-text-white">
+            <i class="fa fa-user w3-xxlarge"></i>
+            <p>Sobre</p>
+        </a>
+
+        <!-- Produtos -->
+        <a href="#produtos" class="w3-bar-item w3-button w3-padding-large w3-hover-white w3-hover-text-black w3-text-white">
+            <i class="fa fa-tag w3-xxlarge"></i>
+            <p>Produtos</p>
+        </a>
+
+        <!-- Parceiros -->
+        <a href="#parceiros" class="w3-bar-item w3-button w3-padding-large w3-hover-white w3-hover-text-black w3-text-white">
+            <i class="fa fa-handshake-o w3-xxlarge"></i>
+            <p>Parceiros</p>
+        </a>
+
+        <!-- Contato -->
+        <a href="#contato" class="w3-bar-item w3-button w3-padding-large w3-hover-white w3-hover-text-black w3-text-white">
+            <i class="fa fa-envelope w3-xxlarge"></i>
+            <p>Contato</p>
+        </a>
+    
+     </nav>
+
+    <div class="w3-top w3-hide-large w3-hide-medium" >
+        <nav class="w3-bar w3-black w3-opacity w3-hover-opacity-off w3-center w3-small">
+            <a href="#home" class="w3-bar-item w3-button" style="width:25% ">Home</a>
+            <a href="#sobre" class="w3-bar-item w3-button" style="width:25% ">Sobre</a>
+            <a href="#produtos" class="w3-bar-item w3-button" style="width:25% ">Produtos</a>
+            <a href="#parceiros" class="w3-bar-item w3-button" style="width:25%">Parceiros</a>
+            <a href="#contato" class="w3-bar-item w3-button" style="width:25%">Contato</a>
+        </nav>
+    </div>
+
+    <div class="w3-padding-large" id="main">
+        <header class="w3-container w3-padding-64 w3-center " id="home">
+            <h1><img src="img/logoamanda.png" alt="Logo Amanda Santos" class="w3-image" width="80%"></h1>
+            <br>
+        </header>
+
+        <div class="w3-content w3-padding-64" id="sobre">
+            <h2 class="w3-text-goiaba">Sobre mim</h2>
+            <hr style="width:200px" class="w3-opacity">
+            <ul class="w3-ul w3-hoverable w3-justified">
+                Me chamo Amanda Santos, esposa, mãe e CLT. Comecei no crochê durante a pandemia, em um período em que precisávamos ficar em casa e encontrar novas formas de ocupar o tempo e acalmar a mente. Minha primeira peça foi uma manta para sofá, feita ponto por ponto, com muita curiosidade e carinho.
+                <br>
+                Depois veio um amigurumi, feito a pedido de uma amiga, e foi aí que percebi o quanto o crochê poderia ir além. Experimentei criar roupas, acessórios e novas peças, e desde então nunca mais parei.
+                <br>
+                O que começou como uma distração em um momento difícil acabou se tornando meu passatempo favorito e uma verdadeira paixão. Hoje, cada peça que faço carrega um pouco dessa história, feita à mão com dedicação, criatividade e muito amor pelo crochê.
+            </ul>
+        </div>
+
+        <div class=" w3-content" id="produtos">
+            <h2 class="w3-text-goiaba">Produtos</h2>
+            <hr style="width:200px" class="w3-opacity">
+
+            <div class="w3-row-padding">
+
+                <div class="w3-third w3-margin-bottom">
+                    <ul class="w3-ul w3-white w3-center w3-opacity w3-hover-opacity-off">
+                        <li style="background-color: #ff8f8f; color: white;" class="w3-xlarge w3-padding-32">Amigurumi</li>
+                        <li class="w3-padding-16">Animais</li>
+                        <li class="w3-padding-16">Hello Kitty</li>
+                        <li class="w3-padding-16">Harry Potter</li>
+                        <li class="w3-padding-16">Natal</li>
+                    </ul>
+                </div>
+
+                <div class="w3-third">
+                    <ul class="w3-ul w3-white w3-center w3-opacity w3-hover-opacity-off">
+                        <li style="background-color: #ff8f8f; color: white;" class="w3-xlarge w3-padding-32">Vestuário</li>
+                        <li class="w3-padding-16">Vestidos</li>
+                        <li class="w3-padding-16">Saídas de Praia</li>
+                        <li class="w3-padding-16">Saias</li>
+                        <li class="w3-padding-16">Cropped</li>
+                    </ul>
+                </div>
+
+                <div class="w3-third">
+                    <ul class="w3-ul w3-white w3-center w3-opacity w3-hover-opacity-off">
+                        <li style="background-color: #ff8f8f; color: white;" class="w3-xlarge w3-padding-32">Decoração</li>
+                        <li class="w3-padding-16">Mantas</li>
+                        <li class="w3-padding-16">Jogo Americano</li>
+                        <li class="w3-padding-16">Cestos</li>
+                        <li class="w3-padding-16">Porta Pepel Higiênico</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+<div class="w3-padding-64 w3-content w3-text-grey" id="parceiros">
+    <h2 class="w3-text-goiaba">Parceiros</h2>
+    <hr style="width:200px" class="w3-opacity">
+
+<div class="w3-section w3-row-padding">
+
+    <div class="w3-third w3-center">
+        <img src="img/circulo.jpg" 
+             style="width:100%; height:200px; object-fit:contain; border:4px solid #ff8f8f; padding:10px; background:white;">
+        <p>Circulo</p>
+    </div>
+
+    <div class="w3-third w3-center">
+        <img src="img/euroroma.jpg" 
+             style="width:100%; height:200px; object-fit:contain; border:4px solid #ff8f8f; padding:10px; background:white;">
+        <p>Euroroma</p>
+    </div>
+
+    <div class="w3-third w3-center">
+        <img src="img/pingouin.jpg" 
+             style="width:100%; height:200px; object-fit:contain; border:4px solid #ff8f8f; padding:10px; background:white;">
+        <p>Pingouin</p>
+    </div>
+
+</div>
+</div>
+
+<div class="w3-padding-64 w3-content w3-text-grey" id="contato">
+    <h2 class="w3-text-goiaba">Contato</h2>
+    <hr style="width:200px" class="w3-opacity">
+
+    <div class="w3-section">
+        <p><i class="fa fa-map-marker fa-fw w3-text-goiaba w3-xxlarge w3-marginright"></i> São Bernardo do Campo - SP, Brasil</p>
+        <p><i class="fa fa-phone fa-fw w3-text-goiaba w3-xxlarge w3-marginright"></i> Telefone: 11 99438-0553</p>
+        <p><i class="fa fa-envelope fa-fw w3-text-goiaba w3-xxlarge w3-marginright"></i> Email: amanda_moreti@yahoo.com.br</p>
+    </div>
+    <br>
+
+    <p>Entre em contato:</p>
+
+    <form>
+        <p><input class="w3-input w3-padding-16" type="text" placeholder="Nome" required></p>
+        <p><input class="w3-input w3-padding-16" type="text" placeholder="Email" required></p>
+        <p><input class="w3-input w3-padding-16" type="text" placeholder="Assunto" required></p>
+        <p><input class="w3-input w3-padding-16" placeholder="Mensagem" required></p>
+        <p><button class="w3-button w3-light-grey w3-padding-large" type="submit">
+            <i class="fa fa-paper-plane"></i> Enviar mensagem
+        </button></p>
+    </form>
+
+</div>
+
+    
+    
+</body>
+</html>
