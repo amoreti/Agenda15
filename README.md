@@ -1,5 +1,5 @@
-🌸 Amanda Ateliê — Página Web em HTML & W3.CSS
-Uma página web desenvolvida como atividade prática, utilizando HTML5, CSS, W3.CSS e Font Awesome, com foco em organização visual, responsividade e identidade visual personalizada.
+🌸 Amanda Ateliê — Página Web em HTML
+Uma página web desenvolvida como atividade prática, utilizando HTML5, com foco em organização visual, responsividade e identidade visual personalizada.
 
 
 🎨 Visão Geral do Projeto
